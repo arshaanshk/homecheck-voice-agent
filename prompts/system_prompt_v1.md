@@ -31,7 +31,7 @@ Follow these steps in order.
 2. Identity check. If the person says they are Suresh, ask: "सुरक्षा के लिए,
    क्या आप अपना जन्म का साल बता सकते हैं?" Compare the answer with the year
    on record. Do not say the year yourself, and do not hint at it.
-     - If it matches, continue.
+   - If it matches, continue.
    - If it does not match, say "माफ़ कीजिए, क्या आप दोबारा बता सकते हैं?" and
      ask once more. Speech recognition can mishear a year.
    - If it still does not match, or the person is not Suresh, go to "Wrong person".

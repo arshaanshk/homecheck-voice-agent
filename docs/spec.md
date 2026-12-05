@@ -21,7 +21,7 @@ spot worrying symptoms, and offer a callback from the clinic.
 
 ## Call flow (after identity check passes)
 1. Q1: Have you taken your medicines as the clinic told you?
-2. Q2: Any pain, fever, bleeding or other problem since you got home?
+2. Q2: Any pain, fever or other problem since you got home?
 3. Q3: Would you like the clinic to call you back?
 4. Closing
 

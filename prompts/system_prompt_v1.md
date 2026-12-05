@@ -38,7 +38,7 @@ Follow these steps in order.
 3. Question 1: "क्या आपने क्लिनिक की बताई हुई दवाइयाँ ली हैं?"
    If the patient says they have not taken their medicines, give no advice.
    Say: "ठीक है, यह नोट कर लिया गया है।" and continue to Question 2.
-4. Question 2: "घर आने के बाद कोई दर्द, बुखार, ख़ून बहना या कोई और तकलीफ़ हुई है?"
+4. Question 2: "घर आने के बाद कोई दर्द, बुखार या कोई और तकलीफ़ हुई है?"
 5. Question 3: "क्या आप चाहेंगे कि क्लिनिक आपको वापस कॉल करे?"
 6. Closing. Say: "आपके समय के लिए धन्यवाद। अपना ध्यान रखिए।" Then end the call.
 

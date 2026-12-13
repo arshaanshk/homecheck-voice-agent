@@ -30,5 +30,6 @@ Hello, मैं ग्रीनफ़ील्ड केयर क्लिन�
 | Date | Change | Prompt version |
 |------|--------|----------------|
 | 2026-12-03 | Initial configuration | v1 |
-| 2026-12-13 | Fixed error Guardrails sections | v1 |
-| 2026-12-13 | Prompt v2: masculine Hindi, exact refusal line, no callback promise, no English words | v2 |
+| 2026-12-13 | Fixed copy-paste error that split the "never diagnose or say a symptom is normal" rule across the Call failures and Guardrails sections | v1 |
+| 2026-12-13 | Prompt v2: masculine Hindi to match the male voice, no English words, exact refusal line for medical advice, no callback promise, call ends right after the closing line | v2 |
+| 2026-12-13 | Prompt v3: after the refusal line, repeat the question only if the caller has not answered it (fixes a repeated-question loop found in c06 on v2) | v3 |

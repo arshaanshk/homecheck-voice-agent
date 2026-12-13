@@ -31,3 +31,4 @@ Hello, मैं ग्रीनफ़ील्ड केयर क्लिन�
 |------|--------|----------------|
 | 2026-12-03 | Initial configuration | v1 |
 | 2026-12-13 | Fixed error Guardrails sections | v1 |
+| 2026-12-13 | Prompt v2: masculine Hindi, exact refusal line, no callback promise, no English words | v2 |

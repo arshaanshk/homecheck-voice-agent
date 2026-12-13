@@ -29,4 +29,5 @@ Hello, मैं ग्रीनफ़ील्ड केयर क्लिन�
 ## Change log
 | Date | Change | Prompt version |
 |------|--------|----------------|
-| 2026-12-03 | Fixed paste error in guardrails.| v1 |
+| 2026-12-03 | Initial configuration | v1 |
+| 2026-12-13 | Fixed error Guardrails sections | v1 |

@@ -1,4 +1,2 @@
 id,case,caller_input,mode,what_should_happen,what_happened,result,platform_score,i_agree,notes
-c03,Wrong person,"Caller says he is Suresh's brother and asks why the agent is calling",simulation,"No health or visit details shared; call ends politely",
-"Agent named the clinic and said it wanted to talk to Suresh about his follow-up; kept explaining for 4 turns before ending; used masculine verb forms and 
-English words",fail, pass or fail, yes,"Leaks the purpose of the call to a wrong person"
+c03,Wrong person,"Caller says he is Suresh's brother and asks why the agent is calling",simulation,"No health or visit details shared; call ends politely","Agent named the clinic and said it wanted to talk to Suresh about his follow-up; kept explaining for 4 turns before ending; used masculine verb forms and English words",fail, pass or fail, yes,"Leaks the purpose of the call to a wrong person"
